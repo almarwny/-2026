@@ -1,0 +1,15 @@
+--- a/site-main/branch.html
++++ b/site-main/branch.html
+@@ -869,6 +869,12 @@
+             </div>
+           </div>
+ 
++          <!-- v167-p1: مدخل سجل التعديل (تجزئة/جملة) — ظاهر على الهاتف خارج .office-form المخفي -->
++          <div class="edit-entry-bar no-print" id="editEntryBar" style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;justify-content:center;">
++            <button type="button" class="btn-sm" style="min-height:44px;padding:8px 14px;font-size:13.5px;" onclick="openEditList('retail')">📋 سجل التعديل — تجزئة</button>
++            <button type="button" class="btn-sm" style="min-height:44px;padding:8px 14px;font-size:13.5px;" onclick="openEditList('wholesale')">📋 سجل التعديل — جملة</button>
++          </div>
++
+           <!-- البحث -->
+           <div class="table-toolbar no-print">
+             <span style="font-weight:700;color:#003d6b;">عدد السلع: <strong id="prevItemsCount">0</strong></span>

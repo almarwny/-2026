@@ -1,0 +1,233 @@
+{
+  "engine": "HeadlessChrome/158.0.8127.0",
+  "harness": "branch.html served with 1-line auth-prime script injected at runtime (no on-disk change)",
+  "viewports": [
+    {
+      "vp": 320,
+      "bar": {
+        "x": 30,
+        "y": 388.3,
+        "w": 272,
+        "h": 96,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "fontSize": "13px",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "buttons": [
+        {
+          "x": 88.1,
+          "y": 388.3,
+          "w": 155.8,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — تجزئة",
+          "hitTest": true,
+          "inViewport": true
+        },
+        {
+          "x": 87.4,
+          "y": 440.3,
+          "w": 157.1,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — جملة",
+          "hitTest": true,
+          "inViewport": true
+        }
+      ],
+      "overlap": false,
+      "sameRow": false,
+      "docScrollW": 320,
+      "innerW": 320,
+      "hOverflow": false
+    },
+    {
+      "vp": 390,
+      "bar": {
+        "x": 30,
+        "y": 360.9,
+        "w": 342,
+        "h": 44,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "fontSize": "13px",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "buttons": [
+        {
+          "x": 205.7,
+          "y": 360.9,
+          "w": 155.8,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — تجزئة",
+          "hitTest": true,
+          "inViewport": true
+        },
+        {
+          "x": 40.5,
+          "y": 360.9,
+          "w": 157.1,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — جملة",
+          "hitTest": true,
+          "inViewport": true
+        }
+      ],
+      "overlap": false,
+      "sameRow": true,
+      "docScrollW": 390,
+      "innerW": 390,
+      "hOverflow": false
+    },
+    {
+      "vp": 768,
+      "bar": {
+        "x": 31,
+        "y": 302.8,
+        "w": 503,
+        "h": 44,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "fontSize": "13px",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "buttons": [
+        {
+          "x": 287.2,
+          "y": 302.8,
+          "w": 155.8,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — تجزئة",
+          "hitTest": true,
+          "inViewport": true
+        },
+        {
+          "x": 122,
+          "y": 302.8,
+          "w": 157.1,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — جملة",
+          "hitTest": true,
+          "inViewport": true
+        }
+      ],
+      "overlap": false,
+      "sameRow": true,
+      "docScrollW": 768,
+      "innerW": 768,
+      "hOverflow": false
+    },
+    {
+      "vp": 1280,
+      "bar": {
+        "x": 19,
+        "y": 489.7,
+        "w": 1242,
+        "h": 44,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "fontSize": "13px",
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      "buttons": [
+        {
+          "x": 644.7,
+          "y": 489.7,
+          "w": 155.8,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — تجزئة",
+          "hitTest": true,
+          "inViewport": true
+        },
+        {
+          "x": 479.5,
+          "y": 489.7,
+          "w": 157.1,
+          "h": 44,
+          "display": "block",
+          "visibility": "visible",
+          "opacity": "1",
+          "fontSize": "13.5px",
+          "bg": "rgba(0, 0, 0, 0)",
+          "text": "📋 سجل التعديل — جملة",
+          "hitTest": true,
+          "inViewport": true
+        }
+      ],
+      "overlap": false,
+      "sameRow": true,
+      "docScrollW": 1280,
+      "innerW": 1280,
+      "hOverflow": false
+    }
+  ],
+  "functional": {
+    "retail": {
+      "shown": true,
+      "title": "سجل أسعار التجزئة — تعديل وحذف",
+      "brands": [
+        "تجزئة-أ",
+        "تجزئة-ب"
+      ]
+    },
+    "closed": true,
+    "wholesale": {
+      "shown": true,
+      "title": "سجل أسعار الجملة — تعديل وحذف",
+      "brands": [
+        "جملة-س",
+        "جملة-ص"
+      ]
+    },
+    "before": "{\"r\":2,\"w\":2}",
+    "isolation": {
+      "after": "{\"r\":2,\"w\":1}",
+      "brands": [
+        "جملة-ص"
+      ]
+    },
+    "empty": {
+      "shown": true,
+      "body": "لا توجد سجلات محفوظة لهذا القسم"
+    }
+  },
+  "pageErrors": []
+}

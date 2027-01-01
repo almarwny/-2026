@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self' https://hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app wss://hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com; object-src 'none'; base-uri 'self'">
+<title>تقرير الأسعار السائدة — مكتب الاقتصاد والصناعة والاستثمار محافظة حجة</title>
+<meta name="robots" content="noindex">
+<!-- v129: بوابة خاصة بكلمة مرور المكتب + جلسة 12 ساعة + تحديث كل 5 دقائق مع إيقاف عند إخفاء التبويب -->
+
+<!-- v125: وسوم المشاركة (واتساب/تيليجرام/تويتر) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مكتب الاقتصاد والصناعة والاستثمار — محافظة حجة">
+<meta property="og:title" content="تقرير الأسعار السائدة — محافظة حجة">
+<meta property="og:description" content="الأسعار السائدة المجمّعة من فروع المديرية — تحديث مستمر">
+<meta property="og:url" content="https://hajjah-prices.web.app/prices.html">
+<meta property="og:image" content="https://hajjah-prices.web.app/og-share.png?v=142">
+<meta property="og:image:secure_url" content="https://hajjah-prices.web.app/og-share.png?v=142">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="شعار المكتب — نظام رصد وتسجيل أسعار السوق">
+<meta property="og:locale" content="ar_YE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="تقرير الأسعار السائدة — محافظة حجة">
+<meta name="twitter:description" content="الأسعار السائدة المجمّعة من فروع المديرية — تحديث مستمر">
+<meta name="twitter:image" content="https://hajjah-prices.web.app/og-share.png?v=142">
+<meta name="description" content="الأسعار السائدة المجمّعة من فروع المديرية — تحديث مستمر">
+<link rel="icon" href="icon.svg">
+<style>
+:root{--brand:#0d234d;--brand2:#33566e;--line:#c9d6e4;--soft:#f4f8fc}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:#eef3f8;color:#1c2b3a}
+.topbar{background:linear-gradient(135deg,var(--brand),#1d3f6e);color:#fff;padding:14px 12px;text-align:center}
+.topbar .org{font-size:13px;opacity:.92;line-height:1.5}
+.topbar .rep{font-size:19px;font-weight:800;margin-top:4px}
+.wrap{max-width:980px;margin:14px auto;padding:0 10px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;box-shadow:0 2px 10px rgba(13,35,77,.07)}
+.meta{background:#fff8e1;border:1px solid #e8d9a0;color:#6b5b1e;border-radius:10px;padding:8px 12px;font-size:13px;line-height:1.7;margin:10px 0}
+.acts{display:flex;gap:6px;justify-content:flex-start;flex-wrap:wrap;margin:8px 0 2px}
+.acts button{border:1px solid var(--line);background:#fff;color:var(--brand);border-radius:8px;padding:7px 14px;font-size:13px;font-weight:700;cursor:pointer}
+.acts button:active{background:var(--soft)}
+.search{width:100%;height:38px;border:1px solid var(--line);border-radius:8px;padding:0 10px;font-size:14px;margin:8px 0 4px}
+.grph{font-weight:800;color:var(--brand);margin:16px 0 4px;font-size:15px;border-bottom:2px solid var(--brand);padding-bottom:3px}
+.tblw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th{background:var(--brand);color:#fff;padding:6px 8px;font-size:12.5px;border:1px solid #33566e}
+td{padding:5px 8px;font-size:12.5px;border:1px solid var(--line);text-align:center}
+td.b{text-align:right;font-weight:600}
+tbody tr:nth-child(even) td{background:var(--soft)}
+@media(max-width:600px){th,td{padding:4px;font-size:11.5px}td.b{white-space:normal;line-height:1.35}.grph{font-size:13.5px}}
+.foot{color:#5b7288;font-size:12px;text-align:center;padding:14px 10px 20px;line-height:1.8}
+.foot a{color:#0b5ea6;font-weight:700;text-decoration:none}
+/* طباعة: تقرير رسمي — v93: شريط كحلي + خط أوضح + ملخص + توقيعات */
+@media print{
+  @page{size:A4;margin:0} /* v93: بلا هوامش = لا عنوان متصفح ولا رابط */
+  body{background:#fff;padding:6mm 10mm 10mm}
+  .topbar{background:#0e3a5d!important;color:#fff!important;border:none;border-radius:8px;padding:12px 14px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .topbar .org{font-size:11.5pt;color:#fff}
+  .topbar .rep{font-size:15pt;color:#fff}
+  .wrap{margin:0;padding:0;max-width:none}
+  .card{border:none;box-shadow:none;padding:0}
+  .acts,.search,.foot{display:none!important}
+  .meta{background:#fff;border:1px solid #000;color:#000}
+  th{background:#10486f!important;color:#fff!important;border:1px solid #0b344f;font-size:12pt;padding:7px 8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  td{border:1px solid #9db8d2;font-size:11pt;padding:6px 8px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  tbody tr:nth-child(even) td{background:#f0f7fd!important}
+  .grph{font-size:13pt}
+  .prsign{display:flex!important}
+}
+/* v93: ملخص + صندوق التوقيعات */
+.smry{display:flex;gap:8px;margin:10px 0 2px}
+.smry>div{flex:1;text-align:center;border:1.5px solid #c9d6e4;border-radius:8px;padding:7px 6px;font-size:11.5px;color:#33566e;background:#fbfdff}
+.smry b{display:block;font-size:20px;line-height:1.3;color:#0b5ea6}
+.prsign{display:none;gap:10px;margin-top:14px}
+.prsign>div{flex:1;text-align:center;border:1.5px solid #c9d6e4;border-radius:8px;padding:8px 10px 6px;font-size:12px;font-weight:800;color:#33566e;background:#fbfdff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.prsign .ln{border-bottom:2px dotted #7d93a8;height:30px;margin:4px 14px 6px}
+.prsign span{font-weight:400;font-size:11px;color:#44566b}
+</style>
+</head>
+<body>
+<style>
+/* v129: بوابة الصفحة الخاصة */
+#pGate{position:fixed;inset:0;z-index:2147483000;background:linear-gradient(160deg,#0d234d 0%,#132d5c 55%,#1b3f7e 100%);display:flex;align-items:center;justify-content:center}
+#pGate .auth-box{background:#fff;border-radius:14px;box-shadow:0 18px 60px rgba(0,0,0,.45);padding:30px 34px;width:min(92vw,390px);text-align:center}
+#pGate h2{margin:8px 0 4px;color:#0d234d;font-size:19px}
+#pGate p{margin:0 0 16px;color:#556;font-size:13px}
+#pGate input{width:100%;height:44px;border:2px solid #4da7d5;border-radius:9px;padding:4px 12px;font-size:18px;text-align:center}
+#pGate input:focus{outline:none;border-color:#0d5ea6;box-shadow:0 0 0 3px rgba(13,94,166,.15)}
+#pGate button{width:100%;height:44px;margin-top:12px;border:none;border-radius:9px;background:#0b7a3d;color:#fff;font-size:16px;cursor:pointer}
+#pGate button:hover{background:#096a34}
+#pGate #pAuthErr{min-height:20px;margin-top:10px;color:#c22;font-size:13px;font-weight:700}
+</style>
+<div id="pGate">
+  <div class="auth-box">
+    <div style="font-size:40px">📈</div>
+    <h2>تقرير الأسعار السائدة — خاص</h2>
+    <p>أدخل كلمة مرور المكتب الرئيسي للعرض</p>
+    <input type="password" id="pPw" autocomplete="off" placeholder="••••••••" aria-label="كلمة مرور المكتب" onkeydown="if(event.key==='Enter')pAuthTry()">
+    <button type="button" onclick="pAuthTry()">دخول 🔓</button>
+    <div id="pAuthErr"></div>
+    <div style="margin-top:14px;font-size:11.5px;color:#889">مكتب الاقتصاد والصناعة والاستثمار — محافظة حجة</div>
+  </div>
+</div>
+<header class="topbar">
+  <div style="display:flex;align-items:center;justify-content:center;gap:14px">
+    <img src="emblem.png" alt="" style="height:54px;width:auto" onerror="this.style.display='none'">
+    <div>
+      <div class="org">الجمهورية اليمنية — وزارة الاقتصاد والصناعة والاستثمار<br>مكتب الاقتصاد والصناعة والاستثمار — محافظة حجة</div>
+      <div class="rep">📊 تقرير الأسعار السائدة</div>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <div class="card">
+    <div class="meta" id="pMeta">جاري تحضير التقرير…</div>
+    <div class="acts"><button onclick="pRef()">🔄 تحديث</button><button onclick="pPr()">🖨 طباعة</button></div>
+    <input class="search" id="pSearch" placeholder="🔍 تصفية بالسلعة أو الماركة…" oninput="pDraw()">
+    <div id="pBody"></div>
+    <div class="prsign"><div>أعدّ التقرير<div class="ln"></div><span>مراقب الأسعار</span></div><div>راجعه<div class="ln"></div><span>رئيس قسم الرصد</span></div><div>يصادق عليه<div class="ln"></div><span>مدير المكتب</span></div></div>
+  </div>
+</div>
+<footer class="foot">جميع الحقوق محفوظة — مكتب الاقتصاد والصناعة والاستثمار محافظة حجة · <a href="merchant.html?login=1">🔑 بوابة التجار</a></footer>
+<script src="safe.js"></script>
+<script>
+/* v129: تقرير الأسعار — صفحة خاصة بكلمة مرور المكتب (جلسة 12 ساعة مشتركة مع office).
+   المصدر: الرصد الرسمي — رصد الفروع + نشر المكتب (office-report) — لكل سلعة آخر رصد بالتاريخ.
+   لا سحب من القاعدة إطلاقاً قبل الدخول — التحديث كل 5 دقائق ويتوقف عند إخفاء التبويب */
+var __PGBUILD='v129';
+/* v84: شفاء ذاتي — إذا كانت النسخة العاملة على الجهاز أقدم من المنشورة (كاش خدمة متأخر) يُعاد التحميل مرة واحدة تلقائياً */
+(function(){
+  try{
+    if(sessionStorage.getItem('pgHeal'))return;
+    fetch('prices.html?_='+Date.now()).then(function(r){return r.text()}).then(function(t){
+      var m=t.match(/__PGBUILD='([^']+)'/);
+      if(!m||m[1]!==__PGBUILD){sessionStorage.setItem('pgHeal','1');location.reload()}
+    }).catch(function(){});
+  }catch(e){}
+})();
+var DB_URL='https://hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app';
+/* ===== v112: مصادقة Firebase المجهولة — كل نداءات قاعدة البيانات تحمل توكناً (القواعد تطلب auth) ===== */
+(function(){
+  var AK='AIzaSyD8m6k6QVDI750UyvyJnJaciN2Uw6elaAY';
+  var AU={t:null,r:null,e:0};
+  function lsGet(k){try{return JSON.parse(localStorage.getItem(k)||'null')}catch(e){return null}}
+  function lsSet(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+  var S=lsGet('mSysAuth');if(S&&S.t)AU=S;
+  function save(){lsSet('mSysAuth',AU)}
+  function signUp(){
+    return fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+AK,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'})
+      .then(function(r){return r.ok?r.json():Promise.reject(r.status)})
+      .then(function(d){AU={t:d.idToken,r:d.refreshToken,e:Date.now()+(parseInt(d.expiresIn,10)-120)*1000};save();return AU.t});
+  }
+  function refresh(){
+    return fetch('https://securetoken.googleapis.com/v1/token?key='+AK,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'grant_type=refresh_token&refresh_token='+encodeURIComponent(AU.r||'')})
+      .then(function(r){return r.ok?r.json():Promise.reject(r.status)})
+      .then(function(d){AU={t:d.id_token,r:d.refresh_token,e:Date.now()+(parseInt(d.expires_in,10)-120)*1000};save();return AU.t});
+  }
+  window.__dbAuth=function(force){
+    if(force)AU.t=null;
+    if(AU.t&&Date.now()<AU.e)return Promise.resolve(AU.t);
+    if(AU.r)return refresh().catch(function(e){if(localStorage.getItem('staffSession'))throw e;return signUp()});
+    return signUp();
+  };
+  var _f=window.fetch.bind(window);
+  window.fetch=function(input,init){
+    try{
+      var u=(typeof input==='string')?input:(input&&input.url)||'';
+      if(u.indexOf('firebasedatabase.app')>-1){
+        return window.__dbAuth().catch(function(){return null}).then(function(tok){
+          var u1=u+(u.indexOf('?')>-1?'&':'?')+'auth='+encodeURIComponent(tok||'');
+          return _f((typeof input==='string')?u1:new Request(u1,input),init).then(function(res){
+            if((res.status===401||res.status===403)&&tok){
+              return window.__dbAuth(true).then(function(t2){
+                var u2=u+(u.indexOf('?')>-1?'&':'?')+'auth='+encodeURIComponent(t2||'');
+                return _f((typeof input==='string')?u2:new Request(u2,input),init);
+              }).catch(function(){return res});
+            }
+            return res;
+          });
+        });
+      }
+    }catch(e){}
+    return _f(input,init);
+  };
+  window.__dbES=function(url,setup){ /* v112: EventSource موقّع يعيد التوصيل بتوكن جديد عند الانقطاع */
+    var cur=null,stop=false;
+    function open(){
+      window.__dbAuth().catch(function(){return null}).then(function(tok){
+        if(stop)return;
+        cur=new EventSource(url+(url.indexOf('?')>-1?'&':'?')+'auth='+encodeURIComponent(tok||''));
+        setup(cur);
+        cur.addEventListener('error',function(){
+          try{cur.close()}catch(e){}
+          cur=null;
+          if(!stop){window.__dbAuth(true).catch(function(){});setTimeout(open,4000)}
+        });
+      });
+    }
+    open();
+    return {close:function(){stop=true;try{if(cur)cur.close()}catch(e){}}};
+  };
+})();
+
+var ROOM='rooms/hajjah-e6ce4de69916eb52f1b1f4c9f60f860d';
+var ROWS=null,TIMER=null;
+/* بناء الصفوف من حمولات الفروع: لكل سلعة آخر رصد رسمي (الأحدث تاريخاً) مع اسم الفرصص الراصد */
+function pBuild(d,off){
+  var rows=[],seen={},cmap={};
+  if(!d||typeof d!=='object')return rows;
+  /* الكتالوج الموحد: دمج كتالوجات كل الفروع (نفس فضاء المفاتيح المشترك) */
+  Object.keys(d).forEach(function(br){
+    ((d[br]||{}).payload||{}).commodities.forEach(function(c){
+      if(c&&c.id&&!cmap[c.id])cmap[c.id]=c;
+    });
+  });
+  Object.keys(d).sort().forEach(function(br){
+    var pl=(d[br]||{}).payload||{};
+    var pv=pl.prevalent||{};
+    Object.keys(pv).forEach(function(date){
+      var day=pv[date]||{};
+      Object.keys(day).forEach(function(cid){
+        var e=day[cid];if(!e||typeof e!=='object')return;
+        var vals=(e.byGov&&(e.byGov[br]||e.byGov[Object.keys(e.byGov)[0]]))||e;
+        var ws=+vals.ws_cur||0,ret=+vals.ret_cur||0;
+        if(!ws&&!ret)return;
+        var c=cmap[cid]||{};
+        var type=String(c.type||'').trim(),brand=String(c.brand||'').trim();
+        var pkg=((c.unit||'')+' '+(c.weight==null?'':c.weight)).trim();
+        var prev=seen[cid];
+        if(!prev||date>prev.date)seen[cid]={cid:cid,g:type,brand:brand,pkg:pkg,ws:ws,ret:ret,date:date,br:br};
+      });
+    });
+  });
+  /* دمج نشر المكتب (office-report.json): لكل سلعة الأحدث تاريخاً يفوز */
+  if(off&&off.items){Object.keys(off.items).forEach(function(cid){
+    var o=off.items[cid];if(!o||typeof o!=='object')return;
+    var ws=(+o.ws)||0,ret=(+o.ret)||0;if(!ws&&!ret)return;
+    var prev=seen[cid],dt=String(o.date||'');
+    if(!prev||dt>prev.date)seen[cid]={cid:cid,g:String(o.g||'').trim(),brand:String(o.brand||'').trim(),pkg:String(o.pkg||'').trim(),ws:ws,ret:ret,date:dt,br:''};
+  })}
+  Object.keys(seen).forEach(function(k){rows.push(seen[k])});
+  rows.sort(function(a,b){return a.g.localeCompare(b.g,'ar')||a.brand.localeCompare(b.brand,'ar')});
+  return rows;
+}
+function pDraw(){
+  var body=document.getElementById('pBody');if(!body)return;
+  if(!ROWS||!ROWS.length){body.innerHTML='<div class="meta">لا توجد أسعار مرصودة بعد — يظهر الرصد الرسمي هنا فور إدخاله من الفروع.</div>';return}
+  var q=(document.getElementById('pSearch').value||'').trim();
+  var list=ROWS.filter(function(r){return !q||(r.g+' '+r.brand).indexOf(q)>-1});
+  if(!list.length){body.innerHTML='<div class="meta">لا نتائج مطابقة للبحث.</div>';return}
+  var h=function(x){return String(x==null?'':x).replace(/[&<>"']/g,function(c){return '&#'+c.charCodeAt(0)+';'})};
+  var nf=function(x){return x?(+x).toLocaleString('en-US'):'—'};
+  var groups={},order=[];
+  list.forEach(function(r){if(!groups[r.g]){groups[r.g]=[];order.push(r.g)}groups[r.g].push(r)});
+  order.sort(function(a,b){return a.localeCompare(b,'ar')});
+  var latest='';list.forEach(function(r){if(r.date>latest)latest=r.date});
+  var html='<div class="smry"><div><b>'+list.length+'</b>سلعة مرصودة</div><div><b>'+order.length+'</b>مجموعة سلع</div><div><b style="font-size:14px;padding-top:3px">'+h(latest||'—')+'</b>آخر رصد رسمي</div></div>';
+  order.forEach(function(g){
+    html+='<div class="grph">'+h(g)+'</div><div class="tblw"><table><thead><tr><th>السلعة / الماركة</th><th>العبوة</th><th>سعر الجملة</th><th>سعر التجزئة</th><th>تاريخ الرصد</th></tr></thead><tbody>';
+    groups[g].forEach(function(r){html+='<tr><td class="b">'+h(r.brand)+'</td><td>'+h(r.pkg||'—')+'</td><td>'+nf(r.ws)+'</td><td>'+nf(r.ret)+'</td><td>'+h(r.date||'—')+'</td></tr>'});
+    html+='</tbody></table></div>';
+  });
+  body.innerHTML=html;
+}
+function pRef(){
+  if(!pSessionOK()){ pStop(); pGateOpen(pGateMsg()); return; } /* v129 */
+  var meta=document.getElementById('pMeta');
+  if(meta)meta.textContent='جاري تحديث التقرير…';
+  Promise.all([
+    fetch(DB_URL+'/'+ROOM+'/branches.json?_='+Date.now()).then(function(r){return r.ok?r.json():null}).catch(function(){return null}),
+    fetch(DB_URL+'/'+ROOM+'/office-report.json?_='+Date.now()).then(function(r){return r.ok?r.json():null}).catch(function(){return null})
+  ]).then(function(rs){
+    ROWS=pBuild(rs[0],rs[1]);
+    var latest='';
+    ROWS.forEach(function(r){if(r.date>latest)latest=r.date});
+    if(meta)meta.textContent=ROWS.length?('مصدر التقرير: الرصد الرسمي — مكتب المحافظة والفروع — آخر رصد: '+latest+' — يتحدّث تلقائياً'):'لا توجد أسعار مرصودة بعد — يظهر الرصد الرسمي هنا فور نشره من المكتب أو إدخاله من الفروع.';
+    pDraw();
+  });
+}
+function pPr(){
+  if(!pSessionOK()){ pStop(); pGateOpen(pGateMsg()); return; } /* v129 */
+  document.body.classList.add('printing');
+  var clean=function(){document.body.classList.remove('printing');window.removeEventListener('afterprint',clean)};
+  window.addEventListener('afterprint',clean);
+  setTimeout(function(){window.print()},60);
+}
+/* ===== v129: البوابة الخاصة — تحقق بكلمة المكتب، جلسة 12 ساعة مشتركة مع office ===== */
+const OPS_PW_OVR_KEY='ops.office.pw_override';
+function opsSha256(ascii){
+  function rr(v,c){return (v>>>c)|(v<<(32-c))}
+  var mathPow=Math.pow,maxWord=mathPow(2,32),result='',words=[],asciiBitLength=ascii.length*8;
+  var hash=[],k=[],primeCounter=0,isComposite={},candidate,i,j;
+  for(candidate=2;primeCounter<64;candidate++){
+    if(!isComposite[candidate]){
+      for(i=0;i<313;i+=candidate)isComposite[i]=candidate;
+      hash[primeCounter]=(mathPow(candidate,.5)*maxWord)|0;
+      k[primeCounter++]=(mathPow(candidate,1/3)*maxWord)|0;
+    }
+  }
+  ascii+='\x80';
+  while(ascii.length%64-56)ascii+='\x00';
+  for(i=0;i<ascii.length;i++){
+    j=ascii.charCodeAt(i);
+    if(j>>8)return '';
+    words[i>>2]|=j<<((3-i)%4)*8;
+  }
+  words[words.length]=(asciiBitLength/maxWord)|0;
+  words[words.length]=asciiBitLength;
+  for(j=0;j<words.length;){
+    var w=words.slice(j,j+=16),oldHash=hash;
+    hash=hash.slice(0,8);
+    for(i=0;i<64;i++){
+      var w15=w[i-15],w2=w[i-2];
+      var a=hash[0],e=hash[4];
+      var temp1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
+        +(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+      var temp2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+      hash=[(temp1+temp2)|0].concat(hash);
+      hash[4]=(hash[4]+temp1)|0;
+    }
+    for(i=0;i<8;i++)hash[i]=(hash[i]+oldHash[i])|0;
+  }
+  for(i=0;i<8;i++)for(j=3;j+1;j--){
+    var b=(hash[i]>>(j*8))&255;
+    result+=((b<16)?0:'')+b.toString(16);
+  }
+  return result;
+}
+
+OPS_AUTH_SALT='hajjah-office-v1|';
+const OPS_AUTH_ROLES=[
+  {h:'', role:'admin', label:'المدير'},
+  {h:'', role:'staff', label:'موظف — صلاحية محدودة'}
+];
+function opsAuthNorm(p){
+  p=String(p||'').trim().toLowerCase();
+  p=p.replace(/[\u0660-\u0669]/g, d => String(d.charCodeAt(0)-0x0660));
+  return p.replace(/[\s\-_.]/g,'');
+}
+
+function opsPwOverrides(){
+  try{ const o=JSON.parse(localStorage.getItem(OPS_PW_OVR_KEY)||'{}'); return (o&&typeof o==='object')?o:{}; }catch(e){ return {}; }
+}
+
+function opsAuthMatch(h){
+  const o=opsPwOverrides();
+  for(const x of OPS_AUTH_ROLES){
+    const ov=(typeof o[x.role]==='string'&&o[x.role].length===64)?o[x.role]:'';
+    if(ov&&h===ov)return x;
+    /* كلمة المدير الأصلية مفتاح طوارئ دائم؛ كلمة الموظف الأصلية تتعطل عند التجاوز */
+    if(h===x.h&&(x.role==='admin'||!ov))return x;
+  }
+  return null;
+}
+
+var P_SESS_MS=43200000;
+function pSessionOK(){
+  try{ const a=localStorage.getItem('ops.office.auth'); if(!a)return false;
+    const at=+(localStorage.getItem('ops.office.at')||0);
+    const age=Date.now()-at;
+    return !!at&&age>=0&&age<=P_SESS_MS;
+  }catch(e){ return false; }
+}
+function pGateMsg(){
+  try{ if(localStorage.getItem('ops.office.auth')||localStorage.getItem('ops.office.at'))return '⏳ انتهت جلستك (12 ساعة) — أدخل كلمة مرور المكتب من جديد'; }catch(e){}
+  return '';
+}
+function pStart(){ if(!TIMER){ pRef(); TIMER=setInterval(function(){pRef()},300000); } }
+function pStop(){ if(TIMER){ clearInterval(TIMER); TIMER=null; } }
+function pGateOpen(msg){
+  var g=document.getElementById('pGate'); if(!g)return;
+  g.style.display='flex';
+  var e=document.getElementById('pAuthErr');
+  if(e){ e.textContent=msg||''; if(msg)setTimeout(function(){ if(e.textContent===msg)e.textContent=''; },8000); }
+  var i=document.getElementById('pPw'); if(i)setTimeout(function(){ i.focus(); },150);
+}
+function pGateClose(){ var g=document.getElementById('pGate'); if(g)g.style.display='none'; }
+function pAuthTry(){
+  var v=document.getElementById('pPw').value;
+  var h=opsSha256(OPS_AUTH_SALT+opsAuthNorm(v));
+  var r=opsAuthMatch(h);
+  if(r){
+    try{ localStorage.setItem('ops.office.auth', r.role); }catch(e){}
+    try{ localStorage.setItem('ops.office.at', Date.now()); }catch(e){}
+    document.getElementById('pPw').value='';
+    pGateClose(); pStart();
+  } else {
+    var e=document.getElementById('pAuthErr');
+    e.textContent='كلمة المرور غير صحيحة — حاول مرة أخرى';
+    document.getElementById('pPw').value='';
+    setTimeout(function(){ e.textContent=''; },2600);
+  }
+}
+(function(){
+  if(pSessionOK()){ pGateClose(); pStart(); } else { pStop(); pGateOpen(pGateMsg()); }
+})();
+document.addEventListener('visibilitychange',function(){
+  if(document.hidden){ pStop(); }
+  else if(pSessionOK()){ pGateClose(); pStart(); }
+  else { pStop(); pGateOpen(pGateMsg()); }
+});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(function(){})}
+</script>
+</body>
+</html>
