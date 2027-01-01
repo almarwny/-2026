@@ -1,0 +1,186 @@
+{
+  "320": {
+    "seeded": {
+      "r": 101,
+      "w": 1
+    },
+    "nav": {
+      "rows": 100,
+      "info": "‹ السابق صفحة 1 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "page2": {
+      "rows": 1,
+      "first": "صنف 101",
+      "info": "‹ السابق صفحة 2 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "backToPage1": {
+      "rows": 100,
+      "first": "صنف 1"
+    },
+    "checkAllOn": 100,
+    "checkAllOff": 0,
+    "dialogs": [
+      "حذف 100 سجل نهائياً؟"
+    ],
+    "integrityAfterCancel": {
+      "retail": 101,
+      "wholesale": 1,
+      "rowsOnPage": 100,
+      "stillChecked": 100
+    },
+    "reach": {
+      "lastRowBtn": {
+        "hittable": true,
+        "inViewport": true
+      },
+      "pagerBtn": {
+        "hittable": true,
+        "inViewport": true
+      }
+    },
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "",
+      "hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app"
+    ],
+    "pageErrors": []
+  },
+  "390": {
+    "seeded": {
+      "r": 101,
+      "w": 1
+    },
+    "nav": {
+      "rows": 100,
+      "info": "‹ السابق صفحة 1 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "page2": {
+      "rows": 1,
+      "first": "صنف 101",
+      "info": "‹ السابق صفحة 2 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "backToPage1": {
+      "rows": 100,
+      "first": "صنف 1"
+    },
+    "checkAllOn": 100,
+    "checkAllOff": 0,
+    "dialogs": [
+      "حذف 100 سجل نهائياً؟"
+    ],
+    "integrityAfterCancel": {
+      "retail": 101,
+      "wholesale": 1,
+      "rowsOnPage": 100,
+      "stillChecked": 100
+    },
+    "reach": {
+      "lastRowBtn": {
+        "hittable": true,
+        "inViewport": true
+      },
+      "pagerBtn": {
+        "hittable": true,
+        "inViewport": true
+      }
+    },
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "",
+      "hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app"
+    ],
+    "pageErrors": []
+  },
+  "768": {
+    "seeded": {
+      "r": 101,
+      "w": 1
+    },
+    "nav": {
+      "rows": 100,
+      "info": "‹ السابق صفحة 1 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "page2": {
+      "rows": 1,
+      "first": "صنف 101",
+      "info": "‹ السابق صفحة 2 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "backToPage1": {
+      "rows": 100,
+      "first": "صنف 1"
+    },
+    "checkAllOn": 100,
+    "checkAllOff": 0,
+    "dialogs": [
+      "حذف 100 سجل نهائياً؟"
+    ],
+    "integrityAfterCancel": {
+      "retail": 101,
+      "wholesale": 1,
+      "rowsOnPage": 100,
+      "stillChecked": 100
+    },
+    "reach": {
+      "lastRowBtn": {
+        "hittable": true,
+        "inViewport": true
+      },
+      "pagerBtn": {
+        "hittable": true,
+        "inViewport": true
+      }
+    },
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "",
+      "hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app"
+    ],
+    "pageErrors": []
+  },
+  "1280": {
+    "seeded": {
+      "r": 101,
+      "w": 1
+    },
+    "nav": {
+      "rows": 100,
+      "info": "‹ السابق صفحة 1 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "page2": {
+      "rows": 1,
+      "first": "صنف 101",
+      "info": "‹ السابق صفحة 2 من 2 — إجمالي 101 سجل التالي ›"
+    },
+    "backToPage1": {
+      "rows": 100,
+      "first": "صنف 1"
+    },
+    "checkAllOn": 100,
+    "checkAllOff": 0,
+    "dialogs": [
+      "حذف 100 سجل نهائياً؟"
+    ],
+    "integrityAfterCancel": {
+      "retail": 101,
+      "wholesale": 1,
+      "rowsOnPage": 100,
+      "stillChecked": 100
+    },
+    "reach": {
+      "lastRowBtn": {
+        "hittable": true,
+        "inViewport": true
+      },
+      "pagerBtn": {
+        "hittable": true,
+        "inViewport": true
+      }
+    },
+    "externalHosts": [
+      "fonts.googleapis.com",
+      "",
+      "hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app"
+    ],
+    "pageErrors": []
+  }
+}

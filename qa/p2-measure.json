@@ -1,0 +1,1066 @@
+{
+ "layout": {
+  "before": {
+   "320": {
+    "checkAll": 44,
+    "bulkBtn": 30,
+    "pagerBtns": [
+     30,
+     30
+    ],
+    "rowActionBtns": [
+     44,
+     44
+    ],
+    "labelMode": "absolute",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 22.1,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "#",
+      "textW": 5.6,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "التاريخ",
+      "textW": 23.7,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "المحافظة",
+      "textW": 40.5,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "النوع",
+      "textW": 19.7,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 58.5,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "العبوة",
+      "textW": 26.4,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 47.1,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "التاجر",
+      "textW": 19.9,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 37,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 92
+     },
+     {
+      "label": "إجراءات",
+      "textW": 30,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 0
+     }
+    ],
+    "worstLabel": {
+     "label": "الاسم/الماركة",
+     "textW": 58.5,
+     "band": 92,
+     "collision": false
+    },
+    "modal": {
+     "clientH": 483,
+     "scrollH": 621,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 396,
+     "scrollH": 20793,
+     "nestedScroll": true,
+     "overflowY": "auto",
+     "maxH": "397.6px"
+    },
+    "hOverflow": false,
+    "docW": 320,
+    "innerW": 320,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": false,
+     "modalScrollTop": 138,
+     "modalCanScrollEnd": true
+    }
+   },
+   "390": {
+    "checkAll": 44,
+    "bulkBtn": 30,
+    "pagerBtns": [
+     30,
+     30
+    ],
+    "rowActionBtns": [
+     44,
+     44
+    ],
+    "labelMode": "absolute",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 22.1,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "#",
+      "textW": 5.6,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "التاريخ",
+      "textW": 23.7,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "المحافظة",
+      "textW": 40.5,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "النوع",
+      "textW": 19.7,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 58.5,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "العبوة",
+      "textW": 26.4,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 47.1,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "التاجر",
+      "textW": 19.9,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 37,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 120
+     },
+     {
+      "label": "إجراءات",
+      "textW": 30,
+      "fontSize": "10px",
+      "position": "absolute",
+      "band": 0
+     }
+    ],
+    "worstLabel": {
+     "label": "الاسم/الماركة",
+     "textW": 58.5,
+     "band": 120,
+     "collision": false
+    },
+    "modal": {
+     "clientH": 483,
+     "scrollH": 581,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 396,
+     "scrollH": 20337,
+     "nestedScroll": true,
+     "overflowY": "auto",
+     "maxH": "397.6px"
+    },
+    "hOverflow": false,
+    "docW": 390,
+    "innerW": 390,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": false,
+     "modalScrollTop": 98,
+     "modalCanScrollEnd": true
+    }
+   },
+   "768": {
+    "checkAll": 44,
+    "bulkBtn": 30,
+    "pagerBtns": [
+     30,
+     30
+    ],
+    "rowActionBtns": [
+     44,
+     44
+    ],
+    "labelMode": "absolute",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 24.3,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "#",
+      "textW": 6.1,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "التاريخ",
+      "textW": 26.1,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "المحافظة",
+      "textW": 44.6,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "النوع",
+      "textW": 21.7,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 64.3,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "العبوة",
+      "textW": 29,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 51.8,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "التاجر",
+      "textW": 21.9,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 40.7,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 306.6
+     },
+     {
+      "label": "إجراءات",
+      "textW": 33,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 0
+     }
+    ],
+    "worstLabel": {
+     "label": "الاسم/الماركة",
+     "textW": 64.3,
+     "band": 306.6,
+     "collision": false
+    },
+    "modal": {
+     "clientH": 870,
+     "scrollH": 900,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 715,
+     "scrollH": 34039,
+     "nestedScroll": true,
+     "overflowY": "auto",
+     "maxH": "716.8px"
+    },
+    "hOverflow": false,
+    "docW": 768,
+    "innerW": 768,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": false,
+     "modalScrollTop": 30,
+     "modalCanScrollEnd": true
+    }
+   },
+   "1280": {
+    "checkAll": 13,
+    "bulkBtn": 30,
+    "pagerBtns": [
+     30,
+     30
+    ],
+    "rowActionBtns": [
+     25,
+     25
+    ],
+    "labelMode": "static(stacked)",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 25.4,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "#",
+      "textW": 6.5,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "التاريخ",
+      "textW": 27.3,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "المحافظة",
+      "textW": 46.6,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "النوع",
+      "textW": 22.6,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 67.2,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "العبوة",
+      "textW": 30.3,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 53.6,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "التاجر",
+      "textW": 22.9,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 40.7,
+      "fontSize": "11px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "إجراءات",
+      "textW": 34.5,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     }
+    ],
+    "worstLabel": null,
+    "modal": {
+     "clientH": 680,
+     "scrollH": 723,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 558,
+     "scrollH": 3428,
+     "nestedScroll": true,
+     "overflowY": "auto",
+     "maxH": "560px"
+    },
+    "hOverflow": false,
+    "docW": 1280,
+    "innerW": 1280,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": false,
+     "modalScrollTop": 43,
+     "modalCanScrollEnd": true
+    }
+   }
+  },
+  "after": {
+   "320": {
+    "checkAll": 44,
+    "bulkBtn": 44,
+    "pagerBtns": [
+     44,
+     44
+    ],
+    "rowActionBtns": [
+     44,
+     44
+    ],
+    "labelMode": "static(stacked)",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 24.3,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "#",
+      "textW": 6.1,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "التاريخ",
+      "textW": 26.1,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "المحافظة",
+      "textW": 44.6,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "النوع",
+      "textW": 21.7,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 64.3,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "العبوة",
+      "textW": 29,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 51.8,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "التاجر",
+      "textW": 21.9,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 40.7,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "إجراءات",
+      "textW": 33,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     }
+    ],
+    "worstLabel": null,
+    "modal": {
+     "clientH": 483,
+     "scrollH": 69674,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 69411,
+     "scrollH": 69411,
+     "nestedScroll": false,
+     "overflowY": "visible",
+     "maxH": "none"
+    },
+    "hOverflow": false,
+    "docW": 320,
+    "innerW": 320,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": true,
+     "modalScrollTop": 69191,
+     "modalCanScrollEnd": true
+    }
+   },
+   "390": {
+    "checkAll": 44,
+    "bulkBtn": 44,
+    "pagerBtns": [
+     44,
+     44
+    ],
+    "rowActionBtns": [
+     44,
+     44
+    ],
+    "labelMode": "static(stacked)",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 24.3,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "#",
+      "textW": 6.1,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "التاريخ",
+      "textW": 26.1,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "المحافظة",
+      "textW": 44.6,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "النوع",
+      "textW": 21.7,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 64.3,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "العبوة",
+      "textW": 29,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 51.8,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "التاجر",
+      "textW": 21.9,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 40.7,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     },
+     {
+      "label": "إجراءات",
+      "textW": 33,
+      "fontSize": "11px",
+      "position": "static",
+      "band": 0
+     }
+    ],
+    "worstLabel": null,
+    "modal": {
+     "clientH": 483,
+     "scrollH": 69620,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 69411,
+     "scrollH": 69411,
+     "nestedScroll": false,
+     "overflowY": "visible",
+     "maxH": "none"
+    },
+    "hOverflow": false,
+    "docW": 390,
+    "innerW": 390,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": true,
+     "modalScrollTop": 69137,
+     "modalCanScrollEnd": true
+    }
+   },
+   "768": {
+    "checkAll": 44,
+    "bulkBtn": 44,
+    "pagerBtns": [
+     44,
+     44
+    ],
+    "rowActionBtns": [
+     44,
+     44
+    ],
+    "labelMode": "absolute",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 24.3,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "#",
+      "textW": 6.1,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "التاريخ",
+      "textW": 26.1,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "المحافظة",
+      "textW": 44.6,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "النوع",
+      "textW": 21.7,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 64.3,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "العبوة",
+      "textW": 29,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 51.8,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "التاجر",
+      "textW": 21.9,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 40.7,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 307.5
+     },
+     {
+      "label": "إجراءات",
+      "textW": 33,
+      "fontSize": "11px",
+      "position": "absolute",
+      "band": 0
+     }
+    ],
+    "worstLabel": {
+     "label": "الاسم/الماركة",
+     "textW": 64.3,
+     "band": 307.5,
+     "collision": false
+    },
+    "modal": {
+     "clientH": 870,
+     "scrollH": 56897,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 56688,
+     "scrollH": 56688,
+     "nestedScroll": false,
+     "overflowY": "visible",
+     "maxH": "none"
+    },
+    "hOverflow": false,
+    "docW": 768,
+    "innerW": 768,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": true,
+     "modalScrollTop": 56027,
+     "modalCanScrollEnd": true
+    }
+   },
+   "1280": {
+    "checkAll": 13,
+    "bulkBtn": 30,
+    "pagerBtns": [
+     30,
+     30
+    ],
+    "rowActionBtns": [
+     25,
+     25
+    ],
+    "labelMode": "static(stacked)",
+    "labels": [
+     {
+      "label": "تحديد",
+      "textW": 25.4,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "#",
+      "textW": 6.5,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "التاريخ",
+      "textW": 27.3,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "المحافظة",
+      "textW": 46.6,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "النوع",
+      "textW": 22.6,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "الاسم/الماركة",
+      "textW": 67.2,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "العبوة",
+      "textW": 30.3,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "السعر (ريال)",
+      "textW": 53.6,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "التاجر",
+      "textW": 22.9,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "ملاحظات",
+      "textW": 40.7,
+      "fontSize": "11px",
+      "position": "static",
+      "band": -8
+     },
+     {
+      "label": "إجراءات",
+      "textW": 34.5,
+      "fontSize": "11.5px",
+      "position": "static",
+      "band": -8
+     }
+    ],
+    "worstLabel": null,
+    "modal": {
+     "clientH": 680,
+     "scrollH": 723,
+     "scrollable": true
+    },
+    "tableWrap": {
+     "clientH": 558,
+     "scrollH": 3428,
+     "nestedScroll": true,
+     "overflowY": "auto",
+     "maxH": "560px"
+    },
+    "hOverflow": false,
+    "docW": 1280,
+    "innerW": 1280,
+    "reach": {
+     "pager": true,
+     "pagerHittable": [
+      true,
+      true
+     ],
+     "lastRowBtnHittable": false,
+     "modalScrollTop": 43,
+     "modalCanScrollEnd": true
+    }
+   }
+  }
+ },
+ "functional": {
+  "320": {
+   "page2": {
+    "rows": 1,
+    "first": "صنف 101",
+    "pager": "‹ السابق صفحة 2 من 2 — إجمالي 101 سجل التالي ›"
+   },
+   "checked": 100,
+   "dialogs": [
+    "حذف 100 سجل نهائياً؟"
+   ],
+   "pageErrors": []
+  },
+  "390": {
+   "page2": {
+    "rows": 1,
+    "first": "صنف 101",
+    "pager": "‹ السابق صفحة 2 من 2 — إجمالي 101 سجل التالي ›"
+   },
+   "checked": 100,
+   "dialogs": [
+    "حذف 100 سجل نهائياً؟"
+   ],
+   "pageErrors": []
+  },
+  "labels768": [
+   {
+    "l": "تحديد",
+    "w": 24.3,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "#",
+    "w": 6.1,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "التاريخ",
+    "w": 26.1,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "المحافظة",
+    "w": 44.6,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "النوع",
+    "w": 21.7,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "الاسم/الماركة",
+    "w": 64.3,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "العبوة",
+    "w": 29,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "السعر (ريال)",
+    "w": 51.8,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "التاجر",
+    "w": 21.9,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "ملاحظات",
+    "w": 40.7,
+    "band": 307.5,
+    "ok": true
+   },
+   {
+    "l": "إجراءات",
+    "w": 33,
+    "band": 0,
+    "ok": false
+   }
+  ]
+ }
+}

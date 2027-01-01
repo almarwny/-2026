@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>غرفة عمليات رصد الأسعار — محافظة حجة</title>
+<!-- v128: جلسات 12 ساعة (R1) + رسالة الانتهاء (R2) + بوابة موحدة بلا نماذج مكررة (R3) -->
+
+<!-- v125: وسوم المشاركة (واتساب/تيليجرام/تويتر) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مكتب الاقتصاد والصناعة والاستثمار — محافظة حجة">
+<meta property="og:title" content="غرفة عمليات رصد الأسعار — محافظة حجة">
+<meta property="og:description" content="البوابة الموحدة لدخول غرفة العمليات والفروع — رصد أسعار السوق في محافظة حجة">
+<meta property="og:url" content="https://hajjah-prices.web.app/">
+<meta property="og:image" content="https://hajjah-prices.web.app/og-share.png?v=142">
+<meta property="og:image:secure_url" content="https://hajjah-prices.web.app/og-share.png?v=142">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="شعار المكتب — نظام رصد وتسجيل أسعار السوق">
+<meta property="og:locale" content="ar_YE">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="غرفة عمليات رصد الأسعار — محافظة حجة">
+<meta name="twitter:description" content="البوابة الموحدة لدخول غرفة العمليات والفروع — رصد أسعار السوق في محافظة حجة">
+<meta name="twitter:image" content="https://hajjah-prices.web.app/og-share.png?v=142">
+<meta name="description" content="البوابة الموحدة لدخول غرفة العمليات والفروع — رصد أسعار السوق في محافظة حجة">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<style>
+html,body{margin:0;height:100%;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
+body{background:linear-gradient(160deg,#0d234d 0%,#132d5c 55%,#1b3f7e 100%);display:flex;align-items:center;justify-content:center;direction:rtl}
+.auth-box{background:#fff;border-radius:14px;box-shadow:0 18px 60px rgba(0,0,0,.45);padding:30px 34px;width:min(92vw,400px);text-align:center}
+h2{margin:8px 0 4px;color:#0d234d;font-size:19px}
+p.sub{margin:0 0 16px;color:#556;font-size:13px}
+input{width:100%;height:44px;border:2px solid #4da7d5;border-radius:9px;padding:4px 12px;font-size:18px;text-align:center;letter-spacing:2px;direction:ltr;box-sizing:border-box}
+input:focus{outline:none;border-color:#0d5ea6;box-shadow:0 0 0 3px rgba(13,94,166,.15)}
+button{width:100%;height:44px;margin-top:12px;border:none;border-radius:9px;background:#0b7a3d;color:#fff;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+button:hover{background:#096a34}
+#err{min-height:20px;margin-top:10px;color:#c22;font-size:13px;font-weight:700}
+.hint{margin-top:14px;font-size:12px;color:#456;background:#f2f7fc;border:1px solid #d7e6f2;border-radius:8px;padding:8px 10px;line-height:1.9}
+.note{margin-top:12px;font-size:11.5px;color:#889}
+#acct{margin-top:12px;text-align:center}#acct summary{cursor:pointer;color:#0d5ea6;font-size:13px;font-weight:700}#acct input{margin-top:10px;letter-spacing:0;font-size:15px}
+</style>
+</head>
+<body>
+<div class="auth-box">
+  <div style="font-size:40px">🏢</div>
+  <h2>غرفة عمليات رصد الأسعار — محافظة حجة</h2>
+  <p class="sub">البوابة الموحدة — أدخل كلمة المرور</p>
+  <div id="legacy">
+  <input type="password" id="pw" autocomplete="off" placeholder="••••••••" aria-label="كلمة مرور الدخول" onkeydown="if(event.key==='Enter')goTry()">
+  <button type="button" onclick="goTry()">دخول 🔓</button>
+  </div>
+  <details id="acct"><summary>👤 دخول بحساب (بريد وكلمة مرور)</summary>
+    <input type="email" id="em" autocomplete="username" placeholder="البريد الإلكتروني" aria-label="البريد الإلكتروني">
+    <input type="password" id="apw" autocomplete="current-password" placeholder="كلمة المرور" aria-label="كلمة مرور الحساب" onkeydown="if(event.key==='Enter')goAccount()">
+    <button type="button" id="abtn" onclick="goAccount()">دخول بالحساب</button>
+  </details>
+  <div id="err"></div>
+  <div class="note">مكتب الاقتصاد والصناعة والاستثمار — محافظة حجة</div>
+</div>
+<script src="safe.js"></script>
+<script>
+function sha256hex(ascii){
+  function rr(v,c){return (v>>>c)|(v<<(32-c))}
+  var mathPow=Math.pow,maxWord=mathPow(2,32),result='',words=[],asciiBitLength=ascii.length*8;
+  var hash=[],k=[],primeCounter=0,isComposite={},candidate,i,j;
+  for(candidate=2;primeCounter<64;candidate++){
+    if(!isComposite[candidate]){
+      for(i=0;i<313;i+=candidate)isComposite[i]=candidate;
+      hash[primeCounter]=(mathPow(candidate,.5)*maxWord)|0;
+      k[primeCounter++]=(mathPow(candidate,1/3)*maxWord)|0;
+    }
+  }
+  ascii+='\x80';
+  while(ascii.length%64-56)ascii+='\x00';
+  for(i=0;i<ascii.length;i++){
+    j=ascii.charCodeAt(i);
+    if(j>>8)return '';
+    words[i>>2]|=j<<((3-i)%4)*8;
+  }
+  words[words.length]=(asciiBitLength/maxWord)|0;
+  words[words.length]=asciiBitLength;
+  for(j=0;j<words.length;){
+    var w=words.slice(j,j+=16),oldHash=hash;
+    hash=hash.slice(0,8);
+    for(i=0;i<64;i++){
+      var w15=w[i-15],w2=w[i-2];
+      var a=hash[0],e=hash[4];
+      var temp1=hash[7]+(rr(e,6)^rr(e,11)^rr(e,25))+((e&hash[5])^((~e)&hash[6]))+k[i]
+        +(w[i]=(i<16)?w[i]:(w[i-16]+(rr(w15,7)^rr(w15,18)^(w15>>>3))+w[i-7]+(rr(w2,17)^rr(w2,19)^(w2>>>10)))|0);
+      var temp2=(rr(a,2)^rr(a,13)^rr(a,22))+((a&hash[1])^(a&hash[2])^(hash[1]&hash[2]));
+      hash=[(temp1+temp2)|0].concat(hash);
+      hash[4]=(hash[4]+temp1)|0;
+    }
+    for(i=0;i<8;i++)hash[i]=(hash[i]+oldHash[i])|0;
+  }
+  for(i=0;i<8;i++)for(j=3;j+1;j--){
+    var b=(hash[i]>>(j*8))&255;
+    result+=((b<16)?0:'')+b.toString(16);
+  }
+  return result;
+}
+function authNorm(p){
+  p=String(p||'').trim().toLowerCase();
+  p=p.replace(/[\u0660-\u0669]/g, d => String(d.charCodeAt(0)-0x0660));
+  return p.replace(/[\s\-_.]/g,'');
+}
+const BR_SALT='hajjah-branch-v1|';
+const BR_LIST=[];
+const BR_MASTER='';
+const OF_SALT='hajjah-office-v1|';
+const OF_LIST=[];
+function ovr(key){
+  try{ const o=JSON.parse(localStorage.getItem(key)||'{}'); return (o&&typeof o==='object')?o:{}; }catch(e){ return {}; }
+}
+function hex64(v){ return typeof v==='string' && /^[0-9a-f]{64}$/.test(v) ? v : ''; }
+/* نفس قواعد التطبيقين حرفياً */
+function findOffice(h){
+  const o=ovr('ops.office.pw_override');
+  for(const x of OF_LIST){
+    const ov=hex64(o[x.role]);
+    if(ov&&h===ov)return x;
+    if(h===x.h&&(x.role==='admin'||!ov))return x; /* كلمة المدير الأصلية مفتاح طوارئ دائم */
+  }
+  return null;
+}
+const DB='https://hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app';
+const ROOM='rooms/hajjah-e6ce4de69916eb52f1b1f4c9f60f860d';
+const OWNER_UID='k5umqMlfvpfsZug45FV9cEPoRql1';
+function say(t){const x=document.getElementById('err');x.textContent=t;setTimeout(()=>{if(x.textContent===t)x.textContent=''},6000)}
+async function goAccount(){
+  const email=document.getElementById('em').value.trim(), password=document.getElementById('apw').value;
+  if(!email||!password){say('اكتب البريد وكلمة المرور');return}
+  const btn=document.getElementById('abtn');btn.disabled=true;
+  try{
+    const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key='+AK,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,password,returnSecureToken:true})});
+    if(!r.ok){say('البريد أو كلمة المرور غير صحيحة');return}
+    const d=await r.json();
+    let who=d.localId===OWNER_UID?{role:'office'}:null;
+    if(!who){
+      const x=await fetch(DB+'/'+ROOM+'/roles/'+encodeURIComponent(d.localId)+'.json?auth='+encodeURIComponent(d.idToken));
+      who=x.ok?await x.json():null;
+    }
+    const ok=who&&(who.role==='office'||who.role==='office_staff'||(who.role==='branch'&&who.branch));
+    if(!ok){say('هذا الحساب بلا صلاحية — راجع مدير المكتب');return}
+    localStorage.setItem('mSysAuth',JSON.stringify({t:d.idToken,r:d.refreshToken,e:Date.now()+(parseInt(d.expiresIn,10)-120)*1000}));
+    localStorage.setItem('staffSession',JSON.stringify({email:email,uid:d.localId,role:who.role,branch:who.branch||''}));
+    document.getElementById('apw').value='';
+    if(who.role==='branch')enterBranch({name:who.branch});
+    else enterOffice({role:who.role==='office'?'admin':'staff'});
+  }catch(e){say('تعذر الدخول — تأكد من الاتصال')}
+  finally{btn.disabled=false}
+}
+/* الدخول بكلمة المرور القديمة يُنهي أي حساب محفوظ على الجهاز */
+function goOffice(r){ window.staffSignOut(); enterOffice(r); }
+function goBranch(b){ window.staffSignOut(); enterBranch(b); }
+function enterOffice(r){
+  try{ localStorage.setItem('ops.office.auth', r.role); }catch(e){}
+  try{ localStorage.setItem('ops.office.at', Date.now()); }catch(e){} /* v130: طابع الجلسة مع الدخول من البوابة */
+  location.replace('office.html');
+}
+function enterBranch(b){
+  try{ localStorage.setItem('yipo_branch_auth', b.name); localStorage.setItem('yipo_branch_name', b.name); localStorage.setItem('yipo_branch_at', Date.now()); }catch(e){} /* v130: طابع الجلسة مع الدخول من البوابة */
+  location.replace('branch.html');
+}
+const GOVS_SEC='https://hajjah-prices-default-rtdb.europe-west1.firebasedatabase.app/rooms/hajjah-e6ce4de69916eb52f1b1f4c9f60f860d/govs-sec.json';
+const AK='AIzaSyD8m6k6QVDI750UyvyJnJaciN2Uw6elaAY';
+/* v160: القواعد تطلب auth — نفس توكن الصفحات الأخرى (mSysAuth) */
+async function anonToken(){
+  try{const s=JSON.parse(localStorage.getItem('mSysAuth')||'null');if(s&&s.t&&Date.now()<s.e)return s.t}catch(e){}
+  const r=await fetch('https://identitytoolkit.googleapis.com/v1/accounts:signUp?key='+AK,{method:'POST',headers:{'Content-Type':'application/json'},body:'{"returnSecureToken":true}'});
+  if(!r.ok)throw 0;
+  const d=await r.json();
+  try{if(!localStorage.getItem('staffSession'))localStorage.setItem('mSysAuth',JSON.stringify({t:d.idToken,r:d.refreshToken,e:Date.now()+(parseInt(d.expiresIn,10)-120)*1000}))}catch(e){}
+  return d.idToken;
+}
+/* تعيد null إذا تعذر التحقق ولا توجد نسخة محفوظة */
+async function cloudOverrides(){
+  try{
+    const t=await anonToken();
+    const r=await fetch(GOVS_SEC+'?_='+Date.now()+'&auth='+encodeURIComponent(t));
+    if(r.ok){const j=await r.json()||{};try{localStorage.setItem('yipo_govs_cloud',JSON.stringify(j))}catch(e){}return j}
+  }catch(e){}
+  try{return JSON.parse(localStorage.getItem('yipo_govs_cloud')||'null')}catch(e){return null}
+}
+function findBranch(h,cloud){
+  const o=ovr('yipo_pw_override');
+  for(const b of BR_LIST){
+    const custom=cloud&&hex64(cloud['pw:'+b.name]);
+    if(custom&&h===custom)return b;               /* كلمة سحابية مخصصة */
+    if(cloud&&cloud['off:'+b.name]&&!custom)continue; /* مديرية معطّل مفتاحها الأصلي */
+    if(h===(hex64(o[b.name])||b.h))return b;      /* المفتاح الأصلي/تجاوز الجهاز */
+  }
+  /* مديريات أُضيفت مركزياً (name:xx) */
+  if(cloud)for(const k of Object.keys(cloud)){
+    if(k.startsWith('name:')){
+      const nm=cloud[k];
+      if(!BR_LIST.some(b=>b.name===nm)){
+        const custom=hex64(cloud['pw:'+nm]);
+        if(custom&&h===custom)return {name:nm};
+      }
+    }
+  }
+  return null;
+}
+function goTry(){
+  if(window.ACCOUNTS_ONLY)return;
+  const v=document.getElementById('pw').value;
+  const n=authNorm(v);
+  const r=findOffice(sha256hex(OF_SALT+n));
+  if(r){ goOffice(r); return; }
+  const hb=sha256hex(BR_SALT+n);
+  cloudOverrides().then(cloud=>{
+    const b=cloud?findBranch(hb,cloud):null;
+    if(b){ goBranch(b); return; }
+    if(!cloud&&hb!==BR_MASTER){
+      const x=document.getElementById('err');
+      x.textContent='تعذر التحقق من كلمة الفرع — تأكد من الاتصال ثم أعد المحاولة';
+      setTimeout(()=>{x.textContent='';},4000);
+      return;
+    }
+    if(hb===BR_MASTER){ goBranch({name:'__master__', master:true}); return; }
+    const e=document.getElementById('err');
+    e.textContent='كلمة المرور غير صحيحة — حاول مرة أخرى';
+    document.getElementById('pw').value='';
+    setTimeout(()=>{e.textContent='';},2600);
+  });
+}
+/* R2: رسالة انتهاء الجلسة القادمة من حراس office/branch (?r=) */
+(function(){
+  let m='';
+  try{ m=(location.search.match(/[?&]r=(office|branch)\b/)||[])[1]||''; }catch(e){}
+  if(!m)return;
+  try{ localStorage.removeItem(m==='office'?'ops.office.auth':'yipo_branch_auth'); localStorage.removeItem(m==='office'?'ops.office.at':'yipo_branch_at'); }catch(e){}
+  const e=document.getElementById('err');
+  if(e){
+    e.textContent = m==='office' ? '⏳ انتهت جلستك (12 ساعة) — أدخل كلمة مرور المكتب من جديد' : '⏳ انتهت جلستك (12 ساعة) — أدخل كلمة مرور الفرع من جديد';
+    setTimeout(()=>{ e.textContent=''; }, 8000);
+  }
+})();
+/* جلسة محفوظة ⇒ تحويل مباشر (يعمل دون إنترنت أيضاً) */
+(function(){
+  let of='',br='';
+  try{ of=localStorage.getItem('ops.office.auth')||''; br=localStorage.getItem('yipo_branch_auth')||''; }catch(e){}
+  if(window.ACCOUNTS_ONLY){
+    document.getElementById('legacy').style.display='none';
+    document.getElementById('acct').open=true;
+    document.querySelector('p.sub').textContent='البوابة الموحدة — ادخل بحسابك';
+    if(!window.staffSession()){of='';br=''}
+  }
+  if(of==='admin'||of==='staff'){ location.replace('office.html'); return; }
+  if(br){ location.replace('branch.html'); return; }
+  cloudOverrides();
+  setTimeout(()=>{ const i=document.getElementById('pw'); if(i)i.focus(); },150);
+})();
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{ navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{}); });
+}
+</script>
+</body>
+</html>

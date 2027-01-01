@@ -1,0 +1,24 @@
+{
+  "hosting": [
+    {
+      "site": "hajjah-prices",
+      "public": "site-main",
+      "ignore": [
+        "دليل-الموقع-الموحد.txt",
+
+        "*.bak",
+        "**/*.bak"
+      ],
+      "headers": [
+        { "source": "/safe.js", "headers": [{"key": "Cache-Control", "value": "no-cache"}] },
+        { "source": "/sw.js", "headers": [{"key": "Cache-Control", "value": "no-cache"}] },
+        { "source": "/", "headers": [{"key": "Cache-Control", "value": "no-cache"}] },
+        { "source": "/index.html", "headers": [{"key": "Cache-Control", "value": "no-cache"}] },
+        { "source": "/office.html", "headers": [{"key": "Cache-Control", "value": "no-cache"}] },
+        { "source": "/branch.html", "headers": [{"key": "Cache-Control", "value": "no-cache"}] },
+        { "source": "/prices.html", "headers": [{"key": "Cache-Control", "value": "no-cache"}] },
+        { "source": "/merchant.html", "headers": [{"key": "Cache-Control", "value": "no-cache"}] }
+      ]
+    }
+  ]
+}

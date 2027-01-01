@@ -1,0 +1,95 @@
+--- a/site-main/branch.html
++++ b/site-main/branch.html
+@@ -717,33 +717,12 @@
+   #page-prevalent .note{background:#fff8e1;border:1px solid #f0dfa8;border-radius:12px;padding:10px 14px;margin-top:12px}
+ }
+ </style>
+-<style id="v167-responsive-cards">
+-/* المرحلة الثالثة: تصميم البطاقات المتجاوبة RTL لجدول التعديل (11 عمودًا) */
++<style id="v168-header-mobile">
++/* v168: قواعد الهيدر العامة — مفصولة عن قواعد بطاقات جدول التعديل (كانت مخلوطة في v167) */
+ @media screen and (max-width: 768px) {
+   body { padding-bottom: 120px; }
+   .gov-header .gh-ar,.gov-header .gh-bird,.gov-header .gh-en{max-width:100%;min-width:0}
+   .gov-header .gh-grid { flex-wrap: wrap; overflow: visible; overflow-wrap: anywhere; }
+-  #editListTable, #editListTable * { box-sizing: border-box; }
+-  #editListTable, #editListTable thead, #editListTable tbody, #editListTable th, #editListTable td, #editListTable tr { display: block; width: 100%; max-width: 100%; min-width: 0; }
+-  #editListTable thead { display: none; }
+-  #editListTable tr { margin-bottom: 12px; border: 1.5px solid #7daac3; border-radius: 10px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
+-  #editListTable td { text-align: right; padding: 10px 12px; border: none; border-bottom: 1px solid #edf2f7; position: relative; padding-inline-start: 45%; min-height: 44px; display: flex !important; align-items: center; justify-content: flex-start; }
+-  #editListTable td:first-child { border-radius: 8.5px 8.5px 0 0; }
+-  #editListTable td:last-child { border-bottom: none; background: #f8fafc; justify-content: center; padding-inline-start: 12px; padding-top: 30px; border-radius: 0 0 8.5px 8.5px; }
+-  #editListTable td::before { position: absolute; right: 12px; width: 40%; font-weight: 700; color: #4a5568; font-size: 11px; white-space: nowrap; text-align: right; content: attr(data-label); }
+-  #editListTable td:nth-child(1):not([data-label])::before { content: "تحديد"; }
+-  #editListTable td:nth-child(2):not([data-label])::before { content: "#"; }
+-  #editListTable td:last-child:not([data-label])::before { content: "إجراءات"; top: 8px; }
+-  #editListTable input[type="checkbox"].edit-sel {
+-    position: static !important;
+-    inset: auto !important;
+-    transform: none !important;
+-    margin: 0 !important;
+-  }
+-  #editListTable td:last-child::before { top: 8px; }
+-  #editListTable .row-actions button, #editListTable .edit-btn, #editListTable .del { min-height: 44px; min-width: 80px; font-size: 14px !important; margin: 4px !important; border-radius: 8px !important; display: inline-flex; align-items: center; justify-content: center; }
+-  #editListTable input[type="checkbox"].edit-sel { width: 44px; height: 44px; min-width: 44px; min-height: 44px; cursor: pointer; }
+-  #editCheckAll { width: 44px; height: 44px; min-width: 44px; min-height: 44px; cursor: pointer; }
+ }
+ @media screen and (max-width: 390px) {
+   .gov-header .gh-grid { gap: 6px; padding: 0 8px; }
+@@ -751,8 +730,6 @@
+   .gov-header .gh-bird { height: 46px; }
+   .gov-header .gh-en { height: 44px; }
+   .gov-header .gh-bar h1 { font-size: 13px; line-height: 1.35; }
+-  #editListTable td { padding-inline-start: 40%; }
+-  #editListTable td::before { width: 35%; font-size: 10px; }
+ }
+ @media screen and (max-width: 320px) {
+   .prevalent-main-title { font-size: 14px !important; }
+@@ -762,10 +739,45 @@
+   .gov-header .gh-bird { height: 38px; }
+   .gov-header .gh-en { height: 36px; }
+   .gov-header .gh-bar h1 { font-size: 11px; }
+-  #editListTable td { padding-inline-start: 40%; }
+-  #editListTable td::before { width: 35%; font-size: 10px; }
+ }
+ </style>
++<style id="v167-responsive-cards">
++/* v168 — بطاقات جدول التعديل. كل القواعد مقصورة على #editListTable أو #modalBody */
++@media screen and (max-width: 768px) {
++  #editListTable, #editListTable * { box-sizing: border-box; }
++  #editListTable, #editListTable thead, #editListTable tbody, #editListTable th, #editListTable td, #editListTable tr { display: block; width: 100%; max-width: 100%; min-width: 0; }
++  #editListTable thead { display: none; }
++  /* v168: تعطيل content-visibility على البطاقات (كان contain-intrinsic-size: 26px يخالف ارتفاع البطاقة) */
++  #editListTable tbody tr { content-visibility: visible; contain-intrinsic-size: none; }
++  #editListTable tr { margin-bottom: 12px; border: 1.5px solid #7daac3; border-radius: 10px; background: #fff; box-shadow: 0 2px 6px rgba(0,0,0,0.05); }
++  #editListTable td { text-align: right; padding: 10px 12px; border: none; border-bottom: 1px solid #edf2f7; position: relative; padding-inline-start: 45%; min-height: 44px; display: flex !important; align-items: center; justify-content: flex-start; overflow-wrap: anywhere; word-break: break-word; }
++  #editListTable td:first-child { border-radius: 8.5px 8.5px 0 0; }
++  #editListTable td:last-child { border-bottom: none; background: #f8fafc; justify-content: center; padding-inline-start: 12px; padding-top: 30px; border-radius: 0 0 8.5px 8.5px; }
++  #editListTable td::before { position: absolute; right: 12px; width: 40%; font-weight: 700; color: #4a5568; font-size: 11px; white-space: nowrap; text-align: right; content: attr(data-label); }
++  #editListTable td:last-child::before { top: 8px; }
++  /* v168: دمج قاعدتَي .edit-sel في قاعدة واحدة + accent-color */
++  #editListTable input[type="checkbox"].edit-sel { position: static !important; inset: auto !important; transform: none !important; margin: 0 !important; width: 44px; height: 44px; min-width: 44px; min-height: 44px; cursor: pointer; accent-color: #0b5ea6; }
++  #editCheckAll { width: 44px; height: 44px; min-width: 44px; min-height: 44px; cursor: pointer; accent-color: #0b5ea6; }
++  #editListTable .row-actions button, #editListTable .edit-btn, #editListTable .del { min-height: 44px; min-width: 80px; font-size: 14px !important; margin: 4px !important; border-radius: 8px !important; display: inline-flex; align-items: center; justify-content: center; }
++  /* v168: أهداف لمس 44px لزر «حذف المحدد» وأزرار الترقيم داخل النافذة */
++  #modalBody .table-toolbar { flex-wrap: wrap; row-gap: 8px; }
++  #modalBody .table-toolbar .btn-sm, #modalBody .pager .btn-sm { min-height: 44px; min-width: 44px; display: inline-flex; align-items: center; justify-content: center; }
++  /* v168: حلقات تركيز ظاهرة */
++  #editListTable :is(button,input):focus-visible, #editCheckAll:focus-visible,
++  #modalBody .table-toolbar .btn-sm:focus-visible, #modalBody .pager .btn-sm:focus-visible { outline: 2px solid #0b5ea6; outline-offset: 2px; }
++  /* v168: تمرير واحد فقط — النافذة هي الحاوية (إلغاء التمرير المتداخل داخل .table-wrap) */
++  #modalBody .table-wrap { max-height: none !important; overflow: visible !important; border: 0 !important; margin-top: 0 !important; }
++  .modal-bg .modal { overscroll-behavior: contain; }
++}
++@media screen and (max-width: 390px) {
++  /* v168: التسمية فوق القيمة — لا اعتماد على فجوة 1px ولا على عرض خط بعينه */
++  #editListTable td { flex-direction: column; align-items: flex-start; justify-content: center; padding-inline-start: 12px; padding-top: 8px; padding-bottom: 8px; gap: 2px; }
++  #editListTable td::before { position: static; width: auto; max-width: 100%; white-space: normal; font-size: 11px; line-height: 1.3; margin: 0 0 2px; }
++  #editListTable td:last-child { padding-top: 8px; justify-content: center; }
++  #editListTable td:last-child::before { position: static; top: auto; margin-bottom: 6px; }
++}
++</style>
++
+ </head>
+ <body>
+ <script src="safe.js"></script>

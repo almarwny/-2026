@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "gov.hajjah.prices",
+    "sha256_cert_fingerprints": [
+      "D9:FD:28:92:F9:2B:5E:29:DA:90:E2:6E:E5:15:9F:12:71:97:C9:FC:41:CE:D0:21:FE:E9:1A:3C:FA:E1:93:E8"
+    ]
+  }
+}]
