@@ -1,0 +1,16 @@
+--- a/site-main/office.html
++++ b/site-main/office.html
+@@ -550,6 +550,13 @@
+ @media(max-width:480px){
+   .top-tabs button{flex:1 1 100%}
+ }
++@media(max-width:360px){
++  /* v168: صور الهيدر flex:0 0 auto فتتجاوز العرض على الشاشات الضيقة — تصغير للحد الذي يمنع التجاوز بلا إخفاء */
++  .gov-header .gh-grid{gap:4px;padding:0 6px}
++  .gov-header .gh-ar{height:44px}
++  .gov-header .gh-bird{height:40px}
++  .gov-header .gh-en{height:38px}
++}
+ </style>
+ 
+ <style id="v74-office-cards">

@@ -1,0 +1,11 @@
+--- a/site-main/office.html
++++ b/site-main/office.html
+@@ -327,7 +327,7 @@
+ html[data-theme="dark"] .theme-fab .ic-moon{display:none}
+ 
+ @media(max-width:992px){
+-  .main-wrap{grid-template-columns:1fr;width:calc(100% - 16px)}
++  .main-wrap{grid-template-columns:minmax(0,1fr);width:calc(100% - 16px)}
+   .sidebar{width:100%;position:static;order:-1}
+   .sidebar-title{display:none}
+   .sidebar ul{display:flex;gap:6px;overflow-x:auto;padding:8px;scroll-snap-type:x mandatory}
