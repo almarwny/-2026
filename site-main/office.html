@@ -550,12 +550,16 @@ html.ops-staff #prevClearBtn{display:none !important}
 @media(max-width:480px){
   .top-tabs button{flex:1 1 100%}
 }
-@media(max-width:360px){
-  /* v168: صور الهيدر flex:0 0 auto فتتجاوز العرض على الشاشات الضيقة — تصغير للحد الذي يمنع التجاوز بلا إخفاء */
-  .gov-header .gh-grid{gap:4px;padding:0 6px}
-  .gov-header .gh-ar{height:44px}
-  .gov-header .gh-bird{height:40px}
-  .gov-header .gh-en{height:38px}
+@media(max-width:375px){
+  /* v168: صور الهيدر flex:0 0 auto فتتجاوز العرض — تصغير + حجز مكان زر القائمة العائم (44+12+2) */
+  .gov-header .gh-grid{gap:4px;padding:0 6px;padding-inline-start:58px}
+  .gov-header .gh-ar{height:34px}
+  .gov-header .gh-bird{height:31px}
+  .gov-header .gh-en{height:29px}
+}
+@media(min-width:376px) and (max-width:768px){
+  /* v168: حجز مكان زر القائمة العائم حتى لا يغطي خط الهيدر العربي (بداية السطر = يمين RTL) */
+  .gov-header .gh-grid{padding-inline-start:58px}
 }
 </style>
 
