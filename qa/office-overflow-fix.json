@@ -1,0 +1,584 @@
+[
+  {
+    "w": 320,
+    "vw": 335,
+    "docSW": 335,
+    "contentW": 308,
+    "contentRight": 328,
+    "worstRight": 328,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 302,
+        "w": 78
+      },
+      {
+        "id": "rtab-edit",
+        "right": 213,
+        "w": 78
+      },
+      {
+        "id": "rtab-grid",
+        "right": 123,
+        "w": 78
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "308px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 360,
+    "vw": 360,
+    "docSW": 360,
+    "contentW": 348,
+    "contentRight": 354,
+    "worstRight": 354,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 328,
+        "w": 92
+      },
+      {
+        "id": "rtab-edit",
+        "right": 225,
+        "w": 92
+      },
+      {
+        "id": "rtab-grid",
+        "right": 123,
+        "w": 92
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "348px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 390,
+    "vw": 390,
+    "docSW": 390,
+    "contentW": 378,
+    "contentRight": 384,
+    "worstRight": 384,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 358,
+        "w": 102
+      },
+      {
+        "id": "rtab-edit",
+        "right": 245,
+        "w": 102
+      },
+      {
+        "id": "rtab-grid",
+        "right": 133,
+        "w": 102
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "378px",
+    "func": {
+      "clickGridTab": true,
+      "gridShown": true,
+      "tabRight": 133,
+      "clickEditTab": true,
+      "editShown": true
+    },
+    "errs": []
+  },
+  {
+    "w": 414,
+    "vw": 414,
+    "docSW": 414,
+    "contentW": 402,
+    "contentRight": 408,
+    "worstRight": 408,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 382,
+        "w": 110
+      },
+      {
+        "id": "rtab-edit",
+        "right": 261,
+        "w": 110
+      },
+      {
+        "id": "rtab-grid",
+        "right": 141,
+        "w": 110
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "402px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 618,
+    "vw": 618,
+    "docSW": 618,
+    "contentW": 606,
+    "contentRight": 612,
+    "worstRight": 612,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 586,
+        "w": 178
+      },
+      {
+        "id": "rtab-edit",
+        "right": 397,
+        "w": 178
+      },
+      {
+        "id": "rtab-grid",
+        "right": 209,
+        "w": 178
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "606px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 700,
+    "vw": 700,
+    "docSW": 700,
+    "contentW": 688,
+    "contentRight": 694,
+    "worstRight": 694,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 668,
+        "w": 205
+      },
+      {
+        "id": "rtab-edit",
+        "right": 452,
+        "w": 205
+      },
+      {
+        "id": "rtab-grid",
+        "right": 236,
+        "w": 205
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "688px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 768,
+    "vw": 768,
+    "docSW": 768,
+    "contentW": 756,
+    "contentRight": 762,
+    "worstRight": 762,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 736,
+        "w": 228
+      },
+      {
+        "id": "rtab-edit",
+        "right": 497,
+        "w": 228
+      },
+      {
+        "id": "rtab-grid",
+        "right": 259,
+        "w": 228
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "756px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 769,
+    "vw": 769,
+    "docSW": 769,
+    "contentW": 753,
+    "contentRight": 761,
+    "worstRight": 761,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 747,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 489,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 747,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "753px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 780,
+    "vw": 780,
+    "docSW": 780,
+    "contentW": 764,
+    "contentRight": 772,
+    "worstRight": 772,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 758,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 500,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 758,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "764px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 800,
+    "vw": 800,
+    "docSW": 800,
+    "contentW": 784,
+    "contentRight": 792,
+    "worstRight": 792,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 778,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 520,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 778,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "784px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 820,
+    "vw": 820,
+    "docSW": 820,
+    "contentW": 804,
+    "contentRight": 812,
+    "worstRight": 812,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 798,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 540,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 286,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "804px",
+    "func": {
+      "clickGridTab": true,
+      "gridShown": true,
+      "tabRight": 286,
+      "clickEditTab": true,
+      "editShown": true
+    },
+    "errs": []
+  },
+  {
+    "w": 860,
+    "vw": 860,
+    "docSW": 860,
+    "contentW": 844,
+    "contentRight": 852,
+    "worstRight": 852,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 838,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 580,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 326,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "844px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 900,
+    "vw": 900,
+    "docSW": 900,
+    "contentW": 884,
+    "contentRight": 892,
+    "worstRight": 892,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 878,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 620,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 366,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "884px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 950,
+    "vw": 950,
+    "docSW": 950,
+    "contentW": 934,
+    "contentRight": 942,
+    "worstRight": 942,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 928,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 670,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 416,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "934px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 992,
+    "vw": 992,
+    "docSW": 992,
+    "contentW": 976,
+    "contentRight": 984,
+    "worstRight": 984,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 970,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 712,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 458,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "976px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 993,
+    "vw": 993,
+    "docSW": 993,
+    "contentW": 731,
+    "contentRight": 745,
+    "worstRight": 745,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 731,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 473,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 731,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "731px 220px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 1000,
+    "vw": 1000,
+    "docSW": 1000,
+    "contentW": 738,
+    "contentRight": 752,
+    "worstRight": 752,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 738,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 480,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 738,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "738px 220px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 1024,
+    "vw": 1024,
+    "docSW": 1024,
+    "contentW": 762,
+    "contentRight": 776,
+    "worstRight": 776,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 762,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 504,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 762,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "762px 220px",
+    "func": null,
+    "errs": []
+  },
+  {
+    "w": 1280,
+    "vw": 1280,
+    "docSW": 1280,
+    "contentW": 1018,
+    "contentRight": 1032,
+    "worstRight": 1032,
+    "clipped": false,
+    "tiles": [
+      {
+        "id": "rtab-entry",
+        "right": 1018,
+        "w": 256
+      },
+      {
+        "id": "rtab-edit",
+        "right": 760,
+        "w": 252
+      },
+      {
+        "id": "rtab-grid",
+        "right": 506,
+        "w": 245
+      }
+    ],
+    "allTilesVisible": true,
+    "cols": "1018px 220px",
+    "func": null,
+    "errs": []
+  }
+]
